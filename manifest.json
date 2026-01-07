@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Bing Video to YouTube",
+  "version": "1.0",
+  "description": "Automatically redirects Bing Video pages to the original YouTube video",
+  "content_scripts": [
+    {
+      "matches": ["*://www.bing.com/videos/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
